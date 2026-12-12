@@ -36,6 +36,24 @@ modelo externo ejecutó de verdad un comando delegado y no solo leyó el código
 
 ## Instalación
 
+### Como plugin
+
+Desde una sesión de Claude Code:
+
+```
+/plugin marketplace add matias00allende/claude-code-skills-toolkit
+/plugin install hooks-aviso@matias-allende
+```
+
+El plugin registra los cinco hooks al instalarse (`hooks/hooks.json`), sin
+editar `settings.json`; se desactivan con `/plugin disable hooks-aviso`. Los
+comandos llaman a `python`, que debe estar en el `PATH`. `redaccion_lint.py`
+busca el linter en `~/.claude/skills/redactar/scripts`: si `redactar` se instaló
+como plugin y no por copia, indica su carpeta `scripts` en la variable de
+entorno `REDACCION_LINTER_DIR`; sin ella, ese hook no hace nada.
+
+### Por copia
+
 1. Copia los hooks que quieras a `~/.claude/hooks/`.
 2. Respalda `~/.claude/settings.json`.
 3. Agrega las entradas del hook a `settings.json`. El archivo

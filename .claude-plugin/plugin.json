@@ -1,0 +1,18 @@
+{
+  "name": "hooks-aviso",
+  "description": "Cinco hooks de aviso que no bloquean: delegación a subagentes, documentos editados a mano, integridad de la memoria y dos recordatorios de redacción.",
+  "author": {
+    "name": "Matías Allende",
+    "url": "https://github.com/matias00allende"
+  },
+  "homepage": "https://github.com/matias00allende/claude-code-hooks",
+  "repository": "https://github.com/matias00allende/claude-code-hooks",
+  "license": "MIT",
+  "keywords": [
+    "hooks",
+    "subagentes",
+    "memoria",
+    "redaccion",
+    "español"
+  ]
+}
